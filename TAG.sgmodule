@@ -1,6 +1,6 @@
 #!name=TAG Host Mapping (Slim)
 #!desc=Extracted UUID Host mappings from TAG Profile
-#!update=20261125
+#!update=20261129
 [Host]
 # sankuaei.com -> definition-meaning.top (13)
 c7f0ef4e-cced-4ea8-9569-dcbcc306fb27.sankuaei.com = 5bf96e74-9ffb-4238-9885-14c61b8d22f9.definition-meaning.top
